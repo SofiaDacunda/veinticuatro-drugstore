@@ -1,0 +1,233 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(
+    135deg,
+    #405de6,
+    #833ab4,
+    #c13584,
+    #f56040,
+    #fcaf45
+  );
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Encabezado */
+header {
+  background-color: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  padding: 20px;
+  border-bottom: 3px solid #fcaf45;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  color: #fcaf45;
+}
+
+/* Filtros de categoría */
+#filtros {
+  text-align: center;
+  margin: 20px 0;
+}
+
+#filtros button {
+  margin: 5px;
+  padding: 10px 15px;
+  background-color: #c13584;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#filtros button:hover {
+  background-color: #833ab4;
+}
+
+/* Productos */
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.tarjeta {
+  background-color: white;
+  color: #333;
+  border-radius: 12px;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 0 0 15px rgba(192, 28, 128, 0.3);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 99, 71, 0.5);
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.tarjeta h3 {
+  margin: 5px 0;
+}
+
+/* Controles de cantidad */
+.cantidad-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cantidad-control button {
+  background-color: #fcaf45;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cantidad-control button:hover {
+  background-color: #f56040;
+}
+
+.cantidad-control span {
+  background-color: white;
+  color: #c13584;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  min-width: 24px;
+  text-align: center;
+}
+
+/* Botón común */
+button {
+  background-color: #f56040;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c13584;
+}
+
+/* Carrito visual */
+#carrito-visual {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-top: 3px solid #fcaf45;
+}
+
+#carrito-visual h2 {
+  margin-top: 0;
+  color: #fcaf45;
+}
+
+#lista-carrito {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+#lista-carrito li {
+  margin-bottom: 5px;
+}
+
+/* Botón eliminar del carrito */
+.eliminar-btn {
+  background: transparent;
+  color: #f56040;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: color 0.3s ease;
+}
+
+.eliminar-btn:hover {
+  color: #fcaf45;
+}
+
+/* Total */
+#total {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #fcaf45;
+}
+
+/* Pedido */
+#pedido {
+  background-color: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  padding: 30px;
+  border-top: 3px solid #fcaf45;
+}
+
+#pedido h2 {
+  margin-top: 0;
+  color: #fcaf45;
+}
+
+#pedido label {
+  display: block;
+  margin: 10px 0;
+  color: white;
+}
+
+#pedido button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #833ab4;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#pedido button:hover {
+  background-color: #c13584;
+}
+.agregar-btn.animado {
+  animation: agregarFlash 0.4s ease;
+}
+
+@keyframes agregarFlash {
+  0% {
+    transform: scale(1);
+    background-color: #f56040;
+  }
+  50% {
+    transform: scale(1.1);
+    background-color: #fcaf45;
+  }
+  100% {
+    transform: scale(1);
+    background-color: #f56040;
+  }
+}

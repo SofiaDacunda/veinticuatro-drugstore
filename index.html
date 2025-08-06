@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veinticuatro Drugstore</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Veinticuatro Drugstore</h1>
+      <p>Abierto 24/7 🕒</p>
+    </header>
+
+    <!-- Filtros por tipo de producto -->
+    <div id="filtros">
+      <button onclick="filtrar('todos')">Todos</button>
+      <button onclick="filtrar('snack')">Snacks</button>
+      <button onclick="filtrar('bebida')">Bebidas</button>
+      <button onclick="filtrar('energizante')">Energizantes</button>
+      <button onclick="filtrar('almacen')">Almacen</button>
+      <button onclick="filtrar('golosinas')">Golosinas</button>
+      <button onclick="filtrar('yerbas')">Yerbas</button>
+      <button onclick="filtrar('masitas')">Masitas</button>
+    </div>
+
+    <!-- Productos -->
+    <section id="productos"></section>
+
+    <!-- Carrito visual -->
+    <section id="carrito-visual">
+      <h2>🛒 Tu carrito</h2>
+      <ul id="lista-carrito"></ul>
+      <p id="total">Total: $0</p>
+    </section>
+
+    <!-- Opciones de entrega y pago -->
+    <section id="pedido">
+      <h2>Opciones de entrega</h2>
+      <label
+        ><input type="radio" name="envio" value="retiro" checked /> Retiro en
+        sucursal</label
+      >
+      <label
+        ><input type="radio" name="envio" value="envio" /> Envío a
+        domicilio</label
+      >
+
+      <h2>Medio de pago</h2>
+      <label
+        ><input type="radio" name="pago" value="efectivo" checked />
+        Efectivo</label
+      >
+      <label
+        ><input type="radio" name="pago" value="transferencia" />
+        Transferencia</label
+      >
+
+      <button onclick="finalizarPedido()">Finalizar pedido</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
