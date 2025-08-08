@@ -27,6 +27,10 @@ h1 {
   color: #fcaf45;
 }
 
+.icono-mapa {
+  color: #f50000;
+}
+
 /* Filtros de categoría */
 #filtros {
   text-align: center;
@@ -229,5 +233,82 @@ button:hover {
   100% {
     transform: scale(1);
     background-color: #f56040;
+  }
+}
+
+/* Tablets en horizontal o pantallas medianas (≤ 1024px) */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  #productos {
+    gap: 15px;
+    padding: 30px 15px;
+  }
+
+  .tarjeta {
+    width: 180px;
+    padding: 12px;
+  }
+}
+
+/* Tablets verticales y móviles ≤ 768px */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  #filtros {
+    margin: 15px 0;
+  }
+
+  #filtros button {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+
+  #productos {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .tarjeta {
+    width: 45%;
+  }
+}
+
+/* Móviles ≤ 480px */
+@media (max-width: 480px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #productos {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+  }
+
+  .tarjeta {
+    width: 90%;
+  }
+
+  .cantidad-control {
+    gap: 5px;
+  }
+
+  #pedido {
+    padding: 20px;
+  }
+
+  #pedido button {
+    width: 100%;
+    font-size: 0.9rem;
   }
 }
